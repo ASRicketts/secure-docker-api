@@ -1,0 +1,7 @@
+flask==3.0.3
+pyjwt==2.9.0
+flask-limiter==3.8.0
+redis==5.0.7
+flask-cors==4.0.1
+gunicorn==22.0.0
+python-dotenv==1.0.1
